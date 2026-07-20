@@ -1,6 +1,6 @@
 # Privacy Policy for EmberPath
 
-**Last updated: [16-07-2026]**
+**Last updated: [21-07-2026]**
 
 EmberPath ("the app", "we", "us") is an expense-tracking app for Android. This policy explains
 what data the app collects, why, and how you can control or delete it.
