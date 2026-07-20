@@ -1,6 +1,6 @@
 # Terms of Service for EmberPath
 
-**Last updated: [16-07-2026]**
+**Last updated: [21-07-2026]**
 
 These terms govern your use of EmberPath ("the app", "we", "us"). By creating an account or using
 the app, you agree to them.
